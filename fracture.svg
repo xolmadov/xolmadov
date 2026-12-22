@@ -6,9 +6,11 @@
 <clipPath id="under"><path d="M0 242L1080 67V295H0Z"/></clipPath>
 <style>
 @keyframes cut{0%,86%,100%{transform:translateX(0)}88%{transform:translateX(9px)}89%{transform:translateX(-4px)}92%{transform:translateX(0)}}
-@keyframes flash{from{stroke-dashoffset:1600}to{stroke-dashoffset:-1600}}
-@keyframes shards{50%{transform:translate(3px,-5px)}}
-@media(prefers-reduced-motion:no-preference){.cut{animation:cut 5s infinite}.flash{animation:flash 4s linear infinite}.shards{animation:shards 5s ease-in-out infinite}}
+@keyframes flash{from{stroke-dashoffset:300}to{stroke-dashoffset:-1300}}
+@keyframes shards{50%{transform:translate(-9px,13px)}}
+@keyframes tracer{from{stroke-dashoffset:400}to{stroke-dashoffset:-1000}}
+@keyframes shadow{0%,100%{transform:translateX(-3px)}50%{transform:translateX(5px)}}
+@media(prefers-reduced-motion:no-preference){.spark{animation:tracer 1.8s linear infinite}.echo{animation:shadow 2.4s ease-in-out infinite}.cut{animation:cut 3.5s infinite}.flash{animation:flash 2.2s linear infinite}.shards{animation:shards 2.7s ease-in-out infinite}}
 </style></defs>
 <rect width="1080" height="295" fill="#070709"/>
 <g>
@@ -404,9 +406,10 @@
 </g>
 <path d="M-10 282L1024 0L-10 290ZM-10 259L740 73L-10 264ZM192 295L1090 42L1080 51Z" fill="#e70024"/>
 <path d="M0 241L1080 64" stroke="#f30728" stroke-width="2"/>
-<path class="flash" d="M0 241L1080 64" stroke="#fff" stroke-width="3" stroke-dasharray="140 3100"/>
+<path class="spark" d="M0 286L1024 0M192 295L1090 46" stroke="#ff8b95" stroke-width="4" stroke-dasharray="90 610"/>
+<path class="flash" d="M0 241L1080 64" stroke="#fff" stroke-width="3" stroke-dasharray="205 1395"/>
 <g fill="#f8f7f3" font-family="Arial, sans-serif" font-weight="900" font-size="139" letter-spacing="5" text-anchor="middle">
-<g class="cut" clip-path="url(#slice)"><text x="540" y="188">IZATLO</text></g>
+<text class="echo" x="539" y="189" fill="#c80624">IZATLO</text><g class="cut" clip-path="url(#slice)"><text x="540" y="188">IZATLO</text></g>
 <g clip-path="url(#under)"><text x="534" y="190">IZATLO</text></g></g>
-<text x="540" y="57" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" letter-spacing="13" fill="#fafafa">XOLMADOV</text><rect x="283" y="222" width="514" height="44" fill="#070709"/><text x="540" y="251" font-family="Consolas,monospace" font-size="18" text-anchor="middle" fill="#f7f7f7" letter-spacing="1">Python  /  JavaScript  /  HTML  /  CSS  /  SCSS</text>
+<text x="540" y="57" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="bold" letter-spacing="13" fill="#fafafa">XOLMADOV</text><rect x="154" y="219" width="772" height="50" fill="#070709"/><text x="540" y="251" font-family="Consolas,monospace" font-size="18" text-anchor="middle" fill="#f7f7f7" letter-spacing="1">Python / Django / aiogram / JavaScript / Vue.js / HTML / CSS / SCSS</text>
 </svg>
