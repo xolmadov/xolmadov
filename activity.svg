@@ -7,7 +7,7 @@ text{font-family:Consolas,monospace}
 <rect width="1080" height="300" fill="#09090f"/>
 <text x="57" y="43" font-size="16" letter-spacing="4" fill="#ff405b">GITHUB ACTIVITY</text>
 <text x="1023" y="43" font-size="16" text-anchor="end" fill="#b9aab2">21 Dec 2025 - 22 Dec 2026</text>
-<text x="57" y="116" fill="#fff4ef" font-size="52">88</text>
+<text x="57" y="116" fill="#fff4ef" font-size="52">89</text>
 <text x="134" y="113" fill="#e2cfd6" font-size="19">Contributions</text>
 <text x="420" y="116" fill="#fff4ef" font-size="52">19</text>
 <text x="497" y="113" fill="#e2cfd6" font-size="19">Active days</text>
@@ -379,4 +379,4 @@ text{font-family:Consolas,monospace}
 <rect x="990.7" y="252" width="14" height="14" rx="2" fill="#201b26"/>
 <rect x="1009.0" y="150" width="14" height="14" rx="2" fill="#201b26"/>
 <rect x="1009.0" y="167" width="14" height="14" rx="2" fill="#201b26"/>
-<rect x="1009.0" y="184" width="14" height="14" rx="2" fill="#6c1029" class="lit" style="animation-delay:-4.16s"/></svg>
+<rect x="1009.0" y="184" width="14" height="14" rx="2" fill="#b50f36" class="lit" style="animation-delay:-4.16s"/></svg>
